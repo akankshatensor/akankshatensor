@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Akanksha Singh 👋
 
-<!--
-**akankshatensor/akankshatensor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Data Science & AI Student at IIT Madras
 
-Here are some ideas to get you started:
+💼 Analyst at HCLTech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 BCA Student at Amity University
+
+## Skills
+- Python
+- SQL
+- Machine Learning
+- Data Analysis
+- HTML
+- CSS
+- Git & GitHub
+
+## Current Projects
+- Customer Churn Analysis
+- Portfolio Website
+- Data Science Projects
+
+## Connect With Me
+- GitHub: https://github.com/akankshatensor
